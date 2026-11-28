@@ -1,155 +1,41 @@
 {
-  "_uitleg": "Eigen correcties. Elke regel: \"MAL-ID\": {\"themoviedb_id\": 123}. Waarden hier winnen altijd van alle bronnen. TVDB- en IMDb-ID worden bij TMDB opgehaald. Velden die met _ beginnen worden genegeerd.",
-  "46971": {
-    "themoviedb_id": 86034,
-    "_serie": "Arifureta Prologue"
-  },
-  "64059": {
-    "themoviedb_id": 213331,
-    "_serie": "Boushoku no Berserk S2"
-  },
-  "62516": {
-    "themoviedb_id": 240411,
-    "_serie": "Dandadan S3"
-  },
-  "60557": {
-    "themoviedb_id": 282348,
-    "_serie": "Fanren Xiu Xian Zhuan 4"
-  },
-  "62469": {
-    "themoviedb_id": 261298,
-    "_serie": "Izure Saikyou no Renkinjutsushi 2"
-  },
-  "64441": {
-    "themoviedb_id": 285818,
-    "_serie": "Kanan-sama 2"
-  },
-  "63139": {
-    "themoviedb_id": 207332,
-    "_serie": "Sakamoto Days 2"
-  },
-  "52684": {
-    "themoviedb_id": 198182,
-    "_serie": "Shen Yin Wangzuo 2"
-  },
-  "64516": {
-    "themoviedb_id": 196950,
-    "_serie": "Tongari Boushi no Atelier 2"
-  },
-  "64500": {
-    "themoviedb_id": 245842,
-    "_serie": "Wistoria S3"
-  },
-  "59139": {
-    "themoviedb_id": 111819,
-    "_serie": "Tsukimichi S3"
-  },
-  "64463": {
-    "themoviedb_id": 72517,
-    "_serie": "Youkoso Jitsuryoku 5"
-  },
-  "63820": {
-    "themoviedb_id": 249907,
-    "_serie": "Yuusha-kei ni Shosu"
-  },
-  "52635": {
-    "themoviedb_id": 97860,
-    "_serie": "Kami no Tou S2"
-  },
-  "64495": {
-    "themoviedb_id": 300131,
-    "_serie": "Kill Ao 2"
-  },
-  "37164": {
-    "themoviedb_id": 76806,
-    "_serie": "Yao Shen Ji 2"
-  },
-  "38435": {
-    "themoviedb_id": 76806,
-    "_serie": "Yao Shen Ji 3"
-  },
-  "40734": {
-    "themoviedb_id": 76806,
-    "_serie": "Yao Shen Ji 4"
-  },
-  "50274": {
-    "themoviedb_id": 76806,
-    "_serie": "Yao Shen Ji 5"
-  },
-  "59891": {
-    "themoviedb_id": 76806,
-    "_serie": "Yao Shen Ji 6"
-  },
-  "54285": {
-    "themoviedb_id": 76806,
-    "_serie": "Yao Shen Ji 7"
-  },
-  "58744": {
-    "themoviedb_id": 76806,
-    "_serie": "Yao Shen Ji 8"
-  },
-  "62026": {
-    "themoviedb_id": 76806,
-    "_serie": "Yao Shen Ji 9"
-  },
-  "64455": {
-    "themoviedb_id": 76806,
-    "_serie": "Yao Shen Ji 10"
-  },
-  "40733": {
-    "themoviedb_id": 70923,
-    "_serie": "Zhen Hun Jie 2"
-  },
-  "42359": {
-    "themoviedb_id": 70923,
-    "_serie": "Zhen Hun Jie 2 Chongzhi"
-  },
-  "55790": {
-    "themoviedb_id": 70923,
-    "_serie": "Zhen Hun Jie 3"
-  },
-  "59969": {
-    "themoviedb_id": 70923,
-    "_serie": "Zhen Hun Jie 4"
-  },
-  "62280": {
-    "themoviedb_id": 235808,
-    "_serie": "Xiuluo Wushen 2"
-  },
-  "59434": {
-    "themoviedb_id": 206343,
-    "_serie": "Shen Mu 2"
-  },
-  "60597": {
-    "themoviedb_id": 146339,
-    "_serie": "Da Wang Rao Ming 3"
-  },
-  "64398": {
-    "themoviedb_id": 281233,
-    "_serie": "Guangyin Zhi Wai 2"
-  },
-  "61561": {
-    "themoviedb_id": 206534,
-    "_serie": "Cang Lan Jue 2"
-  },
-  "53905": {
-    "themoviedb_id": 206534,
-    "_serie": "Cang Lan Jue Part 2"
-  },
-  "56704": {
-    "themoviedb_id": 90660,
-    "_serie": "Kengan Ashura S2 Part 2"
-  },
-  "60558": {
-    "themoviedb_id": 225458,
-    "_serie": "Huo Feng Liao Yuan Er"
-  },
-  "62728": {
-    "themoviedb_id": 259537,
-    "_serie": "Jian Lai 2"
-  },
-  "57233": {
-    "themoviedb_id": 211134,
-    "_serie": "Jiaonang Jihua II"
-  }
+  "_uitleg": "Eigen correcties. Elke regel: MAL-ID met themoviedb_id. Waarden hier winnen altijd van alle bronnen. TVDB- en IMDb-ID worden bij TMDB opgehaald. Velden die met _ beginnen worden genegeerd.",
+  "46971": {"themoviedb_id": 86034, "_serie": "Arifureta Prologue"},
+  "64059": {"themoviedb_id": 213331, "_serie": "Boushoku no Berserk S2"},
+  "62516": {"themoviedb_id": 240411, "_serie": "Dandadan S3"},
+  "60557": {"themoviedb_id": 282348, "_serie": "Fanren Xiu Xian Zhuan 4"},
+  "62469": {"themoviedb_id": 261298, "_serie": "Izure Saikyou no Renkinjutsushi 2"},
+  "64441": {"themoviedb_id": 285818, "_serie": "Kanan-sama 2"},
+  "63139": {"themoviedb_id": 207332, "_serie": "Sakamoto Days 2"},
+  "52684": {"themoviedb_id": 198182, "_serie": "Shen Yin Wangzuo 2"},
+  "64516": {"themoviedb_id": 196950, "_serie": "Tongari Boushi no Atelier 2"},
+  "64500": {"themoviedb_id": 245842, "_serie": "Wistoria S3"},
+  "59139": {"themoviedb_id": 111819, "_serie": "Tsukimichi S3"},
+  "64463": {"themoviedb_id": 72517, "_serie": "Youkoso Jitsuryoku 5"},
+  "63820": {"themoviedb_id": 249907, "_serie": "Yuusha-kei ni Shosu"},
+  "52635": {"themoviedb_id": 97860, "_serie": "Kami no Tou S2"},
+  "64495": {"themoviedb_id": 300131, "_serie": "Kill Ao 2"},
+  "37164": {"themoviedb_id": 76806, "_serie": "Yao Shen Ji 2"},
+  "38435": {"themoviedb_id": 76806, "_serie": "Yao Shen Ji 3"},
+  "40734": {"themoviedb_id": 76806, "_serie": "Yao Shen Ji 4"},
+  "50274": {"themoviedb_id": 76806, "_serie": "Yao Shen Ji 5"},
+  "59891": {"themoviedb_id": 76806, "_serie": "Yao Shen Ji 6"},
+  "54285": {"themoviedb_id": 76806, "_serie": "Yao Shen Ji 7"},
+  "58744": {"themoviedb_id": 76806, "_serie": "Yao Shen Ji 8"},
+  "62026": {"themoviedb_id": 76806, "_serie": "Yao Shen Ji 9"},
+  "64455": {"themoviedb_id": 76806, "_serie": "Yao Shen Ji 10"},
+  "40733": {"themoviedb_id": 70923, "_serie": "Zhen Hun Jie 2"},
+  "42359": {"themoviedb_id": 70923, "_serie": "Zhen Hun Jie 2 Chongzhi"},
+  "55790": {"themoviedb_id": 70923, "_serie": "Zhen Hun Jie 3"},
+  "59969": {"themoviedb_id": 70923, "_serie": "Zhen Hun Jie 4"},
+  "62280": {"themoviedb_id": 235808, "_serie": "Xiuluo Wushen 2"},
+  "59434": {"themoviedb_id": 206343, "_serie": "Shen Mu 2"},
+  "60597": {"themoviedb_id": 146339, "_serie": "Da Wang Rao Ming 3"},
+  "64398": {"themoviedb_id": 281233, "_serie": "Guangyin Zhi Wai 2"},
+  "61561": {"themoviedb_id": 206534, "_serie": "Cang Lan Jue 2"},
+  "53905": {"themoviedb_id": 206534, "_serie": "Cang Lan Jue Part 2"},
+  "56704": {"themoviedb_id": 90660, "_serie": "Kengan Ashura S2 Part 2"},
+  "60558": {"themoviedb_id": 225458, "_serie": "Huo Feng Liao Yuan Er"},
+  "62728": {"themoviedb_id": 259537, "_serie": "Jian Lai 2"},
+  "57233": {"themoviedb_id": 211134, "_serie": "Jiaonang Jihua II"}
 }
