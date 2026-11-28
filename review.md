@@ -3,7 +3,7 @@
 Hier twijfelt het script. Controleer de link; klopt het, kopieer dan de laatste kolom in `overrides.json`.
 Staat de juiste serie er niet bij, zoek hem zelf op en gebruik hetzelfde formaat.
 
-Totaal te controleren: **354** (hieronder de 150 nieuwste).
+Totaal te controleren: **676** (hieronder de 150 nieuwste).
 
 | MAL | Titel | Kandidaat (TMDB) | Regel voor overrides.json |
 |---|---|---|---|
@@ -126,6 +126,9 @@ Totaal te controleren: **354** (hieronder de 150 nieuwste).
 | [38717](https://myanimelist.net/anime/38717) | Kidou Senshi Gundam: Senkou no Hathaway 3 | [MOBILE SUIT GUNDAM HATHAWAY The Sorcery of Nymph Circe (2026)](https://www.themoviedb.org/movie/910850) | `"38717": {"themoviedb_id": 910850}` |
 | [38025](https://myanimelist.net/anime/38025) | Himitsukessha Taka no Tsume GG | [Eagle Talon (2006)](https://www.themoviedb.org/tv/44740) (vervolgseizoen?) | `"38025": {"themoviedb_id": 44740}` |
 | [64521](https://myanimelist.net/anime/64521) | Supertrons 2 | [Supertrons (2023)](https://www.themoviedb.org/tv/232322) (vervolgseizoen?) | `"64521": {"themoviedb_id": 232322}` |
+| [64175](https://myanimelist.net/anime/64175) | Baghdad Hime | [The Rose of Baghdad (1949)](https://www.themoviedb.org/movie/121280) | `"64175": {"themoviedb_id": 121280}` |
+| [64138](https://myanimelist.net/anime/64138) | Dango no Yukue | [Chiyogami Manga: The Fate of the Dumplings (1937)](https://www.themoviedb.org/movie/1688466) | `"64138": {"themoviedb_id": 1688466}` |
+| [64065](https://myanimelist.net/anime/64065) | Beni Bara, Shiro Bara | [Snow White and Rose Red (1954)](https://www.themoviedb.org/movie/88199) (vervolgseizoen?) | `"64065": {"themoviedb_id": 88199}` |
 | [63957](https://myanimelist.net/anime/63957) | Shiguang Xiao Juchang | [Link Click: The Daily Life in Lightime (2021)](https://www.themoviedb.org/tv/154716) (vervolgseizoen?) | `"63957": {"themoviedb_id": 154716}` |
 | [63833](https://myanimelist.net/anime/63833) | Baki-dou Part 2 | [BAKI-DOU: The Invincible Samurai (2026)](https://www.themoviedb.org/tv/300054) | `"63833": {"themoviedb_id": 300054}` |
 | [63438](https://myanimelist.net/anime/63438) | Chuldong! Super Wings 9 | [Super Wings (2014)](https://www.themoviedb.org/tv/71026) (vervolgseizoen?) | `"63438": {"themoviedb_id": 71026}` |
@@ -136,13 +139,18 @@ Totaal te controleren: **354** (hieronder de 150 nieuwste).
 | [63360](https://myanimelist.net/anime/63360) | Shishang Zui Qiang Lian Ti Lao Zu | [The Supreme Body Refining Master (2026)](https://www.themoviedb.org/tv/312395) | `"63360": {"themoviedb_id": 312395}` |
 | [63178](https://myanimelist.net/anime/63178) | Kimi to Koete Koi ni Naru Daijesuto Eizo | [With You, Our Love Will Make It Through (2025)](https://www.themoviedb.org/tv/282662) | `"63178": {"themoviedb_id": 282662}` |
 | [63094](https://myanimelist.net/anime/63094) | Xin Baoxiao Xiaoyuan | [新爆笑校园 (2025)](https://www.themoviedb.org/tv/310394) | `"63094": {"themoviedb_id": 310394}` |
+| [62942](https://myanimelist.net/anime/62942) | Loca! | [Loca! (2025)](https://www.themoviedb.org/movie/1499017) | `"62942": {"themoviedb_id": 1499017}` |
+| [62942](https://myanimelist.net/anime/62942) | Loca! | [LOCA (2024)](https://www.themoviedb.org/movie/1175543) | `"62942": {"themoviedb_id": 1175543}` |
 | [62728](https://myanimelist.net/anime/62728) | Jian Lai 2nd Season | [Sword of Coming (2024)](https://www.themoviedb.org/tv/259537) | `"62728": {"themoviedb_id": 259537}` |
 | [62703](https://myanimelist.net/anime/62703) | Bai Lian Cheng Shen 3 | [Apotheosis (2022)](https://www.themoviedb.org/tv/213791) (vervolgseizoen?) | `"62703": {"themoviedb_id": 213791}` |
 | [62680](https://myanimelist.net/anime/62680) | Dinoster: Gonglyongsuhodae 3rd Season | [Quantum Heroes Dinoster (2023)](https://www.themoviedb.org/tv/233547) (vervolgseizoen?) | `"62680": {"themoviedb_id": 233547}` |
 | [62676](https://myanimelist.net/anime/62676) | PetitCure: Precure Fairies Season 2 | [PetitCure ~Precure Fairies~ (2025)](https://www.themoviedb.org/tv/287971) | `"62676": {"themoviedb_id": 287971}` |
 | [62385](https://myanimelist.net/anime/62385) | Ano Hi no Kanojo-tachi: Day 09 - Miu Takigawa | [22/7 (Nanabun no Nijyuuni) (2020)](https://www.themoviedb.org/tv/93875) (vervolgseizoen?) | `"62385": {"themoviedb_id": 93875}` |
+| [62329](https://myanimelist.net/anime/62329) | Odekake Kozame Movie: Tokai no Otomodachi x Yoru wa Neko to Issho Manner Eizou | [Odekake Kozame Movie (2025)](https://www.themoviedb.org/movie/1325332) | `"62329": {"themoviedb_id": 1325332}` |
 | [62280](https://myanimelist.net/anime/62280) | Xiuluo Wushen 2nd Season | [Martial God Asura (2023)](https://www.themoviedb.org/tv/235808) (vervolgseizoen?) | `"62280": {"themoviedb_id": 235808}` |
 | [62276](https://myanimelist.net/anime/62276) | Guimi Zhi Zhu Tebie Pian: Liewu | [Lord of Mysteries (2025)](https://www.themoviedb.org/tv/232230) | `"62276": {"themoviedb_id": 232230}` |
+| [62264](https://myanimelist.net/anime/62264) | Kidou Senshi Gundam: Tekketsu no Orphans - Makuai no Kusabi | [Mobile Suit Gundam: Iron-Blooded Orphans - Urdr-Hunt: Path of the Little Challenger (2025)](https://www.themoviedb.org/movie/1520936) | `"62264": {"themoviedb_id": 1520936}` |
+| [62264](https://myanimelist.net/anime/62264) | Kidou Senshi Gundam: Tekketsu no Orphans - Makuai no Kusabi | [Mobile Suit Gundam: Iron-Blooded Orphans 10th Anniversary Short Film - Wedge of Interposition (2025)](https://www.themoviedb.org/movie/1531600) | `"62264": {"themoviedb_id": 1531600}` |
 | [62249](https://myanimelist.net/anime/62249) | Wu Dong Qian Kun 6th Season | [Martial Universe (2019)](https://www.themoviedb.org/tv/87007) (vervolgseizoen?) | `"62249": {"themoviedb_id": 87007}` |
 | [62231](https://myanimelist.net/anime/62231) | Jochum Season 2 | [Jochum (2024)](https://www.themoviedb.org/tv/256166) | `"62231": {"themoviedb_id": 256166}` |
 | [62149](https://myanimelist.net/anime/62149) | Fate/Grand Order: Fujimaru Ritsuka wa Wakaranai Season 3 | [Fate/Grand Order: You've Lost Ritsuka Fujimaru (2023)](https://www.themoviedb.org/tv/219816) (vervolgseizoen?) | `"62149": {"themoviedb_id": 219816}` |
@@ -153,11 +161,16 @@ Totaal te controleren: **354** (hieronder de 150 nieuwste).
 | [61784](https://myanimelist.net/anime/61784) | Zhu Xian 3rd Season | [Jade Dynasty (2022)](https://www.themoviedb.org/tv/206484) (vervolgseizoen?) | `"61784": {"themoviedb_id": 206484}` |
 | [61655](https://myanimelist.net/anime/61655) | Yi Zhi Baobao | [益智宝贝 (2019)](https://www.themoviedb.org/tv/223248) | `"61655": {"themoviedb_id": 223248}` |
 | [61561](https://myanimelist.net/anime/61561) | Cang Lan Jue 2 | [Love Between Fairy and Devil (2022)](https://www.themoviedb.org/tv/206534) (vervolgseizoen?) | `"61561": {"themoviedb_id": 206534}` |
+| [61547](https://myanimelist.net/anime/61547) | Umi no Triton (2000) | [Triton of the Sea (1979)](https://www.themoviedb.org/movie/280725) (vervolgseizoen?) | `"61547": {"themoviedb_id": 280725}` |
 | [61420](https://myanimelist.net/anime/61420) | Taigu Zhan Hun | [Ancient War Soul (2025)](https://www.themoviedb.org/tv/288418) | `"61420": {"themoviedb_id": 288418}` |
 | [61420](https://myanimelist.net/anime/61420) | Taigu Zhan Hun | [Ancient War Soul (2026)](https://www.themoviedb.org/tv/330275) | `"61420": {"themoviedb_id": 330275}` |
 | [61363](https://myanimelist.net/anime/61363) | YouTuNya 3rd Season | [YouTuNya (2023)](https://www.themoviedb.org/tv/222730) (vervolgseizoen?) | `"61363": {"themoviedb_id": 222730}` |
 | [61326](https://myanimelist.net/anime/61326) | Dokodemo Makibao | [Midori no Makibaō (1996)](https://www.themoviedb.org/tv/34080) (vervolgseizoen?) | `"61326": {"themoviedb_id": 34080}` |
 | [61302](https://myanimelist.net/anime/61302) | E Shou | [Cyborg 009 Nemesis (2026)](https://www.themoviedb.org/tv/317256) | `"61302": {"themoviedb_id": 317256}` |
+| [61227](https://myanimelist.net/anime/61227) | Girls & Panzer: Motto Love Love Sakusen desu! | [Girls und Panzer: Motto Love Love Sakusen Desu! Act 1 (2025)](https://www.themoviedb.org/movie/1591447) | `"61227": {"themoviedb_id": 1591447}` |
+| [61227](https://myanimelist.net/anime/61227) | Girls & Panzer: Motto Love Love Sakusen desu! | [Girls und Panzer: Motto Love Love Sakusen Desu! Act 3 (2026)](https://www.themoviedb.org/movie/1646064) | `"61227": {"themoviedb_id": 1646064}` |
+| [61227](https://myanimelist.net/anime/61227) | Girls & Panzer: Motto Love Love Sakusen desu! | [Girls und Panzer: Motto Love Love Sakusen Desu! Act 2 (2026)](https://www.themoviedb.org/movie/1609620) | `"61227": {"themoviedb_id": 1609620}` |
+| [61054](https://myanimelist.net/anime/61054) | Nishi no Mantra | [Western Mantra (1980)](https://www.themoviedb.org/movie/939724) | `"61054": {"themoviedb_id": 939724}` |
 | [61044](https://myanimelist.net/anime/61044) | Ershisi Jieqi Mima: Chunzhi Pian | [二十四节气密码 (2025)](https://www.themoviedb.org/tv/284450) | `"61044": {"themoviedb_id": 284450}` |
 | [60979](https://myanimelist.net/anime/60979) | Secret Jouju: Byeol-ui Boseog | [Secret Jouju: Bijou of Star (2023)](https://www.themoviedb.org/tv/277967) | `"60979": {"themoviedb_id": 277967}` |
 | [60979](https://myanimelist.net/anime/60979) | Secret Jouju: Byeol-ui Boseog | [Secret Jouju: Bijou of Star (2023)](https://www.themoviedb.org/tv/255812) | `"60979": {"themoviedb_id": 255812}` |
@@ -167,9 +180,12 @@ Totaal te controleren: **354** (hieronder de 150 nieuwste).
 | [60910](https://myanimelist.net/anime/60910) | Hero Inside 2 | [Hero Inside (2023)](https://www.themoviedb.org/tv/238841) | `"60910": {"themoviedb_id": 238841}` |
 | [60890](https://myanimelist.net/anime/60890) | Xing Qia Meng Shao Nu 2: Menghuan Jingling | [星卡梦少女 (2023)](https://www.themoviedb.org/tv/241453) | `"60890": {"themoviedb_id": 241453}` |
 | [60888](https://myanimelist.net/anime/60888) | Xin Qi Bao Long Zhan Che X3: Chao Dou Bao Long | [心奇爆龙战车X 第三季 (2023)](https://www.themoviedb.org/tv/325669) | `"60888": {"themoviedb_id": 325669}` |
+| [60831](https://myanimelist.net/anime/60831) | IDOLiSH7: First Beat | [IDOLiSH7 First BEAT! Movie Edition Part 2 (2025)](https://www.themoviedb.org/movie/1556013) | `"60831": {"themoviedb_id": 1556013}` |
+| [60831](https://myanimelist.net/anime/60831) | IDOLiSH7: First Beat | [IDOLiSH7 First BEAT! Movie Edition Part 1 (2025)](https://www.themoviedb.org/movie/1555998) | `"60831": {"themoviedb_id": 1555998}` |
 | [60822](https://myanimelist.net/anime/60822) | Nai Long | [奶龙 (2022)](https://www.themoviedb.org/tv/220310) | `"60822": {"themoviedb_id": 220310}` |
 | [60822](https://myanimelist.net/anime/60822) | Nai Long | [奶龙 (2021)](https://www.themoviedb.org/tv/277792) | `"60822": {"themoviedb_id": 277792}` |
 | [60822](https://myanimelist.net/anime/60822) | Nai Long | [Nailoong (2023)](https://www.themoviedb.org/tv/221425) | `"60822": {"themoviedb_id": 221425}` |
+| [60814](https://myanimelist.net/anime/60814) | Prime Time | [Prime Time (1958)](https://www.themoviedb.org/movie/553866) (vervolgseizoen?) | `"60814": {"themoviedb_id": 553866}` |
 | [60787](https://myanimelist.net/anime/60787) | Xingchen Bian 6th Season | [Stellar Transformation (2018)](https://www.themoviedb.org/tv/83708) (vervolgseizoen?) | `"60787": {"themoviedb_id": 83708}` |
 | [60577](https://myanimelist.net/anime/60577) | Tong Ling Fei 2nd Season | [Psychic Princess (2018)](https://www.themoviedb.org/tv/84737) (vervolgseizoen?) | `"60577": {"themoviedb_id": 84737}` |
 | [60569](https://myanimelist.net/anime/60569) | Zhongguo Qi Tan 2 | [Yao-Chinese Folktales (2023)](https://www.themoviedb.org/tv/139162) (vervolgseizoen?) | `"60569": {"themoviedb_id": 139162}` |
@@ -177,6 +193,7 @@ Totaal te controleren: **354** (hieronder de 150 nieuwste).
 | [60557](https://myanimelist.net/anime/60557) | Fanren Xiu Xian Chuan: Waihai Fengyun | [A Record of a Mortal's Journey to Immortality: The Void War (2025)](https://www.themoviedb.org/tv/282348) | `"60557": {"themoviedb_id": 282348}` |
 | [60551](https://myanimelist.net/anime/60551) | Hyakushou Kizoku 3rd Season | [Hyakusho Kizoku-the farmer's days (2023)](https://www.themoviedb.org/tv/221165) (vervolgseizoen?) | `"60551": {"themoviedb_id": 221165}` |
 | [60541](https://myanimelist.net/anime/60541) | Wu Dong Qian Kun 5th Season | [Martial Universe (2019)](https://www.themoviedb.org/tv/87007) (vervolgseizoen?) | `"60541": {"themoviedb_id": 87007}` |
+| [60501](https://myanimelist.net/anime/60501) | Si Ji | [Four Seasons Childhood (2023)](https://www.themoviedb.org/movie/1230906) | `"60501": {"themoviedb_id": 1230906}` |
 | [60446](https://myanimelist.net/anime/60446) | Masuda Kousuke Gekijou: Gag Manga Biyori Go | [Gag Manga Biyori (2005)](https://www.themoviedb.org/tv/80007) (vervolgseizoen?) | `"60446": {"themoviedb_id": 80007}` |
 | [60436](https://myanimelist.net/anime/60436) | Renjian Zui Deyi 2nd Season | [Proud Swordsman (2021)](https://www.themoviedb.org/tv/137365) (vervolgseizoen?) | `"60436": {"themoviedb_id": 137365}` |
 | [60420](https://myanimelist.net/anime/60420) | Cang Yuan Tu 2 | [The Demon Hunter (2023)](https://www.themoviedb.org/tv/229192) | `"60420": {"themoviedb_id": 229192}` |
@@ -185,17 +202,3 @@ Totaal te controleren: **354** (hieronder de 150 nieuwste).
 | [60280](https://myanimelist.net/anime/60280) | Zenryoku Usagi (2023) 2nd Season | [Zenryoku Usagi (2023)](https://www.themoviedb.org/tv/296724) (vervolgseizoen?) | `"60280": {"themoviedb_id": 296724}` |
 | [60280](https://myanimelist.net/anime/60280) | Zenryoku Usagi (2023) 2nd Season | [Zenryoku Usagi (2008)](https://www.themoviedb.org/tv/113217) (vervolgseizoen?) | `"60280": {"themoviedb_id": 113217}` |
 | [60191](https://myanimelist.net/anime/60191) | Cheng He Titong 2nd Season | [How Dare You!? (2024)](https://www.themoviedb.org/tv/256783) (vervolgseizoen?) | `"60191": {"themoviedb_id": 256783}` |
-| [60171](https://myanimelist.net/anime/60171) | Wo Shi Da Shenxian 3rd Season | [I Am a Great God (2020)](https://www.themoviedb.org/tv/113035) (vervolgseizoen?) | `"60171": {"themoviedb_id": 113035}` |
-| [60127](https://myanimelist.net/anime/60127) | Insect Land (ONA) | [Insect Land (2022)](https://www.themoviedb.org/tv/194481) (vervolgseizoen?) | `"60127": {"themoviedb_id": 194481}` |
-| [59969](https://myanimelist.net/anime/59969) | Zhen Hun Jie 4th Season | [Rakshasa Street (2016)](https://www.themoviedb.org/tv/70923) (vervolgseizoen?) | `"59969": {"themoviedb_id": 70923}` |
-| [59968](https://myanimelist.net/anime/59968) | Sword Art Online Alternative: Gun Gale Online II - Gala | [Sword Art Online Alternative: Gun Gale Online (2018)](https://www.themoviedb.org/tv/78204) (vervolgseizoen?) | `"59968": {"themoviedb_id": 78204}` |
-| [59927](https://myanimelist.net/anime/59927) | Wan Yu Feng Shen 2nd Season | [Lord of Planet (2021)](https://www.themoviedb.org/tv/154330) (vervolgseizoen?) | `"59927": {"themoviedb_id": 154330}` |
-| [59891](https://myanimelist.net/anime/59891) | Yao Shen Ji 6th Season | [Tales of Demons and Gods (2017)](https://www.themoviedb.org/tv/76806) (vervolgseizoen?) | `"59891": {"themoviedb_id": 76806}` |
-| [59865](https://myanimelist.net/anime/59865) | Shinobanai! Crypto Ninja Sakuya: San no Maki | [Shinobanai! Crypto Ninja Sakuya (2023)](https://www.themoviedb.org/tv/227810) (vervolgseizoen?) | `"59865": {"themoviedb_id": 227810}` |
-| [59765](https://myanimelist.net/anime/59765) | Yishi Du Zun 2nd Season | [The Sovereign's Ascension (2023)](https://www.themoviedb.org/tv/225336) | `"59765": {"themoviedb_id": 225336}` |
-| [59728](https://myanimelist.net/anime/59728) | Sealook | [Sealook (2022)](https://www.themoviedb.org/tv/219266) | `"59728": {"themoviedb_id": 219266}` |
-| [59728](https://myanimelist.net/anime/59728) | Sealook | [Sealook (2023)](https://www.themoviedb.org/tv/329710) | `"59728": {"themoviedb_id": 329710}` |
-| [59728](https://myanimelist.net/anime/59728) | Sealook | [씰룩 (2023)](https://www.themoviedb.org/tv/239481) | `"59728": {"themoviedb_id": 239481}` |
-| [59434](https://myanimelist.net/anime/59434) | Shen Mu 2nd Season | [Tomb of Fallen Gods (2022)](https://www.themoviedb.org/tv/206343) (vervolgseizoen?) | `"59434": {"themoviedb_id": 206343}` |
-| [59385](https://myanimelist.net/anime/59385) | You Shou Yan 4th Season | [Fabulous Beasts (2023)](https://www.themoviedb.org/tv/139168) | `"59385": {"themoviedb_id": 139168}` |
-| [59347](https://myanimelist.net/anime/59347) | Benghuai 3rd: Xialing Huixiang | [Summer Memories (2022)](https://www.themoviedb.org/tv/216186) (vervolgseizoen?) | `"59347": {"themoviedb_id": 216186}` |
