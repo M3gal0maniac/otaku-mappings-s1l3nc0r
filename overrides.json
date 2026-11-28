@@ -1,0 +1,6 @@
+{
+  "_uitleg": "Eigen correcties. Elke regel: \"MAL-ID\": {\"themoviedb_id\": 123, \"thetvdb_id\": 456}. Waarden hier winnen altijd van alle bronnen. Velden die met _ beginnen worden genegeerd.",
+  "_voorbeeld_niet_actief": {
+    "61566": {"themoviedb_id": 123456, "_serie": "Mo Tian Ji"}
+  }
+}
