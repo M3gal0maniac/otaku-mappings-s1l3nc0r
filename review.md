@@ -3,7 +3,7 @@
 Hier twijfelt het script. Controleer de link; klopt het, kopieer dan de laatste kolom in `overrides.json`.
 Staat de juiste serie er niet bij, zoek hem zelf op en gebruik hetzelfde formaat.
 
-Totaal te controleren: **676** (hieronder de 150 nieuwste).
+Totaal te controleren: **700** (hieronder de 150 nieuwste).
 
 | MAL | Titel | Kandidaat (TMDB) | Regel voor overrides.json |
 |---|---|---|---|
