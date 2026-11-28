@@ -21,6 +21,8 @@ jobs:
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           TRAKT_CLIENT_ID: ${{ secrets.TRAKT_CLIENT_ID }}
+          MAX_TRAKT_ROWS: '3000'
+          MAX_TMDB_ROWS: '6000'
         run: python build_mappings.py
       - name: Opslaan in de repository
         run: |
