@@ -1,6 +1,6 @@
 # Bouwrapport
 
-Laatste bouw: 2026-11-28 13:02 UTC  
+Laatste bouw: 2026-11-30 13:54 UTC  
 Anime Offline Database van: 2026-07-04  
 Rijen: 32717 -> 32717 (0 nieuw, 0 gewijzigd)  
 Database herschreven: nee (geen wijzigingen)  
