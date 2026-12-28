@@ -3,7 +3,7 @@
 Hier twijfelt het script. Controleer de link; klopt het, kopieer dan de laatste kolom in `overrides.json`.
 Staat de juiste serie er niet bij, zoek hem zelf op en gebruik hetzelfde formaat.
 
-Totaal te controleren: **662** (hieronder de 150 nieuwste).
+Totaal te controleren: **667** (hieronder de 150 nieuwste).
 
 | MAL | Titel | Kandidaat (TMDB) | Regel voor overrides.json |
 |---|---|---|---|
@@ -41,6 +41,7 @@ Totaal te controleren: **662** (hieronder de 150 nieuwste).
 | [63038](https://myanimelist.net/anime/63038) | Charisma | [Charisma House (2021)](https://www.themoviedb.org/tv/270896) (vervolgseizoen?) | `"63038": {"themoviedb_id": 270896}` |
 | [62991](https://myanimelist.net/anime/62991) | Hua Jianghu: Bu Liang Ren Ba | [Drawing Jianghu: The Rangers (2014)](https://www.themoviedb.org/tv/83463) (vervolgseizoen?) | `"62991": {"themoviedb_id": 83463}` |
 | [62958](https://myanimelist.net/anime/62958) | Zhen Hun Jie 5th Season | [Rakshasa Street (2016)](https://www.themoviedb.org/tv/70923) (vervolgseizoen?) | `"62958": {"themoviedb_id": 70923}` |
+| [62945](https://myanimelist.net/anime/62945) | Di Yi Xulie 2 | [The First Order (2023)](https://www.themoviedb.org/tv/230246) (vervolgseizoen?) | `"62945": {"themoviedb_id": 230246}` |
 | [62651](https://myanimelist.net/anime/62651) | Cang Yuan Tu 3 | [The Demon Hunter (2023)](https://www.themoviedb.org/tv/229192) (vervolgseizoen?) | `"62651": {"themoviedb_id": 229192}` |
 | [62564](https://myanimelist.net/anime/62564) | Tate no Yuusha no Nariagari Season 5 | [The Rising of the Shield Hero (2019)](https://www.themoviedb.org/tv/83095) | `"62564": {"themoviedb_id": 83095}` |
 | [62550](https://myanimelist.net/anime/62550) | Girls Band Cry Movie 2 | [Girls Band Cry THE MOVIE (2027)](https://www.themoviedb.org/movie/1551110) | `"62550": {"themoviedb_id": 1551110}` |
@@ -81,11 +82,11 @@ Totaal te controleren: **662** (hieronder de 150 nieuwste).
 | [59235](https://myanimelist.net/anime/59235) | Minami-ke Korekara | [Minami-ke (2007)](https://www.themoviedb.org/tv/56354) | `"59235": {"themoviedb_id": 56354}` |
 | [58849](https://myanimelist.net/anime/58849) | Garena Free Fire | [Free Fire: Daybreak (None)](https://www.themoviedb.org/tv/254286) | `"58849": {"themoviedb_id": 254286}` |
 | [58527](https://myanimelist.net/anime/58527) | Hodong Wangjawa Laglang Gongju (2022) | [Prince Moon and Princess Sun (1990)](https://www.themoviedb.org/movie/778223) (vervolgseizoen?) | `"58527": {"themoviedb_id": 778223}` |
-| [57095](https://myanimelist.net/anime/57095) | Princess Principal: Crown Handler 6 | [Princess Principal Crown Handler: Chapter 1 (2021)](https://www.themoviedb.org/movie/542507) | `"57095": {"themoviedb_id": 542507}` |
 | [57095](https://myanimelist.net/anime/57095) | Princess Principal: Crown Handler 6 | [Princess Principal Crown Handler: Chapter 2 (2021)](https://www.themoviedb.org/movie/843267) | `"57095": {"themoviedb_id": 843267}` |
+| [57095](https://myanimelist.net/anime/57095) | Princess Principal: Crown Handler 6 | [Princess Principal Crown Handler: Chapter 1 (2021)](https://www.themoviedb.org/movie/542507) | `"57095": {"themoviedb_id": 542507}` |
 | [57095](https://myanimelist.net/anime/57095) | Princess Principal: Crown Handler 6 | [Princess Principal Crown Handler: Chapter 4 (2025)](https://www.themoviedb.org/movie/1438229) | `"57095": {"themoviedb_id": 1438229}` |
-| [57094](https://myanimelist.net/anime/57094) | Princess Principal: Crown Handler 5 | [Princess Principal Crown Handler: Chapter 1 (2021)](https://www.themoviedb.org/movie/542507) | `"57094": {"themoviedb_id": 542507}` |
 | [57094](https://myanimelist.net/anime/57094) | Princess Principal: Crown Handler 5 | [Princess Principal Crown Handler: Chapter 2 (2021)](https://www.themoviedb.org/movie/843267) | `"57094": {"themoviedb_id": 843267}` |
+| [57094](https://myanimelist.net/anime/57094) | Princess Principal: Crown Handler 5 | [Princess Principal Crown Handler: Chapter 1 (2021)](https://www.themoviedb.org/movie/542507) | `"57094": {"themoviedb_id": 542507}` |
 | [57094](https://myanimelist.net/anime/57094) | Princess Principal: Crown Handler 5 | [Princess Principal Crown Handler: Chapter 4 (2025)](https://www.themoviedb.org/movie/1438229) | `"57094": {"themoviedb_id": 1438229}` |
 | [57071](https://myanimelist.net/anime/57071) | Ginga Eiyuu Densetsu: Die Neue These (Zoku-hen) | [The Legend of the Galactic Heroes: Die Neue These (2018)](https://www.themoviedb.org/tv/74018) | `"57071": {"themoviedb_id": 74018}` |
 | [56732](https://myanimelist.net/anime/56732) | Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season | [The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat (2021)](https://www.themoviedb.org/tv/118821) (vervolgseizoen?) | `"56732": {"themoviedb_id": 118821}` |
@@ -97,16 +98,18 @@ Totaal te controleren: **662** (hieronder de 150 nieuwste).
 | [55143](https://myanimelist.net/anime/55143) | Hidari | [HIDARI (None)](https://www.themoviedb.org/movie/1571337) | `"55143": {"themoviedb_id": 1571337}` |
 | [54687](https://myanimelist.net/anime/54687) | Boruto: Naruto Next Generations Part 2 | [Boruto: Naruto Next Generations (2017)](https://www.themoviedb.org/tv/70881) | `"54687": {"themoviedb_id": 70881}` |
 | [53529](https://myanimelist.net/anime/53529) | Sword Art Online (Original Movie) | [Sword Art Online the Movie: Ordinal Scale (2017)](https://www.themoviedb.org/movie/413594) | `"53529": {"themoviedb_id": 413594}` |
+| [53529](https://myanimelist.net/anime/53529) | Sword Art Online (Original Movie) | [Sword Art Online: Extra Edition (2013)](https://www.themoviedb.org/movie/1881049) | `"53529": {"themoviedb_id": 1881049}` |
 | [53529](https://myanimelist.net/anime/53529) | Sword Art Online (Original Movie) | [Sword Art Online the Movie: Integral Domain (None)](https://www.themoviedb.org/movie/1654328) | `"53529": {"themoviedb_id": 1654328}` |
 | [51039](https://myanimelist.net/anime/51039) | Doupo Cangqiong: Nian Fan | [Fights Break Sphere (2017)](https://www.themoviedb.org/tv/79481) (vervolgseizoen?) | `"51039": {"themoviedb_id": 79481}` |
 | [50855](https://myanimelist.net/anime/50855) | Yamato yo, Towa ni: Rebel 3199 | [Be Forever Yamato: Rebel 3199: Part 1: Dark Invasion (2024)](https://www.themoviedb.org/movie/1320669) | `"50855": {"themoviedb_id": 1320669}` |
 | [50855](https://myanimelist.net/anime/50855) | Yamato yo, Towa ni: Rebel 3199 | [Be Forever Yamato: Rebel 3199: Part 2: The Assault of the Burning Sun (2024)](https://www.themoviedb.org/movie/1321953) | `"50855": {"themoviedb_id": 1321953}` |
 | [50855](https://myanimelist.net/anime/50855) | Yamato yo, Towa ni: Rebel 3199 | [Be Forever Yamato Rebel 3199: Part 4: Light Blue Maiden (Sasha) (2025)](https://www.themoviedb.org/movie/1567571) | `"50855": {"themoviedb_id": 1567571}` |
 | [48956](https://myanimelist.net/anime/48956) | Wu Shang Shen Di 2nd Season | [Supreme God Emperor (2020)](https://www.themoviedb.org/tv/107116) | `"48956": {"themoviedb_id": 107116}` |
+| [47787](https://myanimelist.net/anime/47787) | Kaixin Chui Chui | [开心锤锤世界 (None)](https://www.themoviedb.org/tv/300550) | `"47787": {"themoviedb_id": 300550}` |
 | [43629](https://myanimelist.net/anime/43629) | Tokyo Babylon 2021 | [Tokyo Babylon (1992)](https://www.themoviedb.org/tv/44485) (vervolgseizoen?) | `"43629": {"themoviedb_id": 44485}` |
 | [39169](https://myanimelist.net/anime/39169) | Girls & Panzer: Saishuushou Part 6 | [Girls und Panzer das Finale: Part 1 (2017)](https://www.themoviedb.org/movie/474659) | `"39169": {"themoviedb_id": 474659}` |
-| [39169](https://myanimelist.net/anime/39169) | Girls & Panzer: Saishuushou Part 6 | [Girls und Panzer das Finale: Part 3 (2021)](https://www.themoviedb.org/movie/746880) | `"39169": {"themoviedb_id": 746880}` |
 | [39169](https://myanimelist.net/anime/39169) | Girls & Panzer: Saishuushou Part 6 | [Girls und Panzer das Finale: Part 5 (2026)](https://www.themoviedb.org/movie/1592548) | `"39169": {"themoviedb_id": 1592548}` |
+| [39169](https://myanimelist.net/anime/39169) | Girls & Panzer: Saishuushou Part 6 | [Girls und Panzer das Finale: Part 3 (2021)](https://www.themoviedb.org/movie/746880) | `"39169": {"themoviedb_id": 746880}` |
 | [38717](https://myanimelist.net/anime/38717) | Kidou Senshi Gundam: Senkou no Hathaway 3 | [Mobile Suit Gundam Hathaway (2021)](https://www.themoviedb.org/movie/685274) | `"38717": {"themoviedb_id": 685274}` |
 | [38717](https://myanimelist.net/anime/38717) | Kidou Senshi Gundam: Senkou no Hathaway 3 | [MOBILE SUIT GUNDAM HATHAWAY The Sorcery of Nymph Circe (2026)](https://www.themoviedb.org/movie/910850) | `"38717": {"themoviedb_id": 910850}` |
 | [38025](https://myanimelist.net/anime/38025) | Himitsukessha Taka no Tsume GG | [Eagle Talon (2006)](https://www.themoviedb.org/tv/44740) (vervolgseizoen?) | `"38025": {"themoviedb_id": 44740}` |
@@ -131,6 +134,7 @@ Totaal te controleren: **662** (hieronder de 150 nieuwste).
 | [62676](https://myanimelist.net/anime/62676) | PetitCure: Precure Fairies Season 2 | [PetitCure ~Precure Fairies~ (2025)](https://www.themoviedb.org/tv/287971) | `"62676": {"themoviedb_id": 287971}` |
 | [62385](https://myanimelist.net/anime/62385) | Ano Hi no Kanojo-tachi: Day 09 - Miu Takigawa | [22/7 (Nanabun no Nijyuuni) (2020)](https://www.themoviedb.org/tv/93875) (vervolgseizoen?) | `"62385": {"themoviedb_id": 93875}` |
 | [62329](https://myanimelist.net/anime/62329) | Odekake Kozame Movie: Tokai no Otomodachi x Yoru wa Neko to Issho Manner Eizou | [Odekake Kozame Movie (2025)](https://www.themoviedb.org/movie/1325332) | `"62329": {"themoviedb_id": 1325332}` |
+| [62276](https://myanimelist.net/anime/62276) | Guimi Zhi Zhu Tebie Pian: Liewu | [诡秘之主 特别篇：白银城篇·猎物篇 (2026)](https://www.themoviedb.org/tv/327055) | `"62276": {"themoviedb_id": 327055}` |
 | [62276](https://myanimelist.net/anime/62276) | Guimi Zhi Zhu Tebie Pian: Liewu | [Lord of Mysteries (2025)](https://www.themoviedb.org/tv/232230) | `"62276": {"themoviedb_id": 232230}` |
 | [62264](https://myanimelist.net/anime/62264) | Kidou Senshi Gundam: Tekketsu no Orphans - Makuai no Kusabi | [Mobile Suit Gundam: Iron-Blooded Orphans - Urdr-Hunt: Path of the Little Challenger (2025)](https://www.themoviedb.org/movie/1520936) | `"62264": {"themoviedb_id": 1520936}` |
 | [62264](https://myanimelist.net/anime/62264) | Kidou Senshi Gundam: Tekketsu no Orphans - Makuai no Kusabi | [Mobile Suit Gundam: Iron-Blooded Orphans 10th Anniversary Short Film - Wedge of Interposition (2025)](https://www.themoviedb.org/movie/1531600) | `"62264": {"themoviedb_id": 1531600}` |
@@ -202,5 +206,3 @@ Totaal te controleren: **662** (hieronder de 150 nieuwste).
 | [59163](https://myanimelist.net/anime/59163) | Robot Trains Season 2 | [Robot Trains (2015)](https://www.themoviedb.org/tv/103631) (vervolgseizoen?) | `"59163": {"themoviedb_id": 103631}` |
 | [59098](https://myanimelist.net/anime/59098) | Bai Lian Feisheng Lu 2nd Season | [Hundred Refining Soaring Record (2023)](https://www.themoviedb.org/tv/223685) | `"59098": {"themoviedb_id": 223685}` |
 | [59087](https://myanimelist.net/anime/59087) | Jiandao Di Yi Xian 2nd Season | [Supreme Sword God (2022)](https://www.themoviedb.org/tv/204526) (vervolgseizoen?) | `"59087": {"themoviedb_id": 204526}` |
-| [59051](https://myanimelist.net/anime/59051) | Pororo Gonglyong-woldeu | [Dino world Pororo (2017)](https://www.themoviedb.org/tv/129837) (vervolgseizoen?) | `"59051": {"themoviedb_id": 129837}` |
-| [59036](https://myanimelist.net/anime/59036) | Shitasaki kara Koi 2nd Season | [Love from the Tip of the Tongue (2023)](https://www.themoviedb.org/tv/237756) | `"59036": {"themoviedb_id": 237756}` |
